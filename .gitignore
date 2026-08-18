@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build
+backend/build/
+backend/tmp/
+frontend/dist/
+
+# Environment
+.env
+.env.local
+.env.development
+backend/.env
+backend/.env.test
+frontend/.env
+
+# IDE / OS
+.idea/
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
+
+# Adonis
+backend/.adonisjs/server/*.js.map
